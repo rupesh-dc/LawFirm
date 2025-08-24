@@ -1,0 +1,36 @@
+{
+  "name": "ayushi-mishra-and-associates",
+  "version": "1.0.0",
+  "description": "Modern law firm website with Next.js and Strapi CMS",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run develop",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "start": "concurrently \"npm run start:frontend\" \"npm run start:backend\"",
+    "start:frontend": "cd frontend && npm run start",
+    "start:backend": "cd backend && npm run start",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "clean": "rm -rf node_modules frontend/node_modules backend/node_modules",
+    "lint": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "law-firm",
+    "nextjs",
+    "strapi",
+    "tailwind",
+    "typescript",
+    "legal-website"
+  ],
+  "author": "Elite Legal Partners",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
