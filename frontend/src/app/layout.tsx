@@ -21,6 +21,16 @@ export const metadata: Metadata = {
   description: "Leading law firm providing exceptional legal services with integrity, expertise, and personalized attention. Contact us for consultation on corporate law, litigation, and legal advisory services.",
   keywords: "law firm, legal services, attorney, lawyer, corporate law, litigation, legal consultation",
   authors: [{ name: "Ayushi Mishra And Associates" }],
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: '32x32' }
+    ],
+    apple: [
+      { url: '/apple-icon.svg', type: 'image/svg+xml', sizes: '180x180' }
+    ],
+    shortcut: '/favicon.ico'
+  },
   openGraph: {
     title: "Ayushi Mishra And Associates - Premier Law Firm",
     description: "Leading law firm providing exceptional legal services with integrity, expertise, and personalized attention.",

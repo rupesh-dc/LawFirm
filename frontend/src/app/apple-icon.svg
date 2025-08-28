@@ -1,0 +1,29 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:oklch(0.278 0.067 258.338);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:oklch(0.615 0.152 259.816);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with gradient -->
+  <rect width="180" height="180" rx="32" fill="url(#gradient)" />
+  
+  <!-- Scale icon (Balance scales) -->
+  <g transform="translate(45, 45)" stroke="white" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Central pole -->
+    <line x1="45" y1="20" x2="45" y2="70"/>
+    <!-- Top crossbeam -->
+    <line x1="25" y1="30" x2="65" y2="30"/>
+    <!-- Left scale plate -->
+    <circle cx="30" cy="30" r="15"/>
+    <!-- Right scale plate -->
+    <circle cx="60" cy="30" r="15"/>
+    <!-- Base -->
+    <line x1="30" y1="70" x2="60" y2="70"/>
+    <!-- Chains for left scale -->
+    <line x1="30" y1="15" x2="30" y2="30"/>
+    <!-- Chains for right scale -->
+    <line x1="60" y1="15" x2="60" y2="30"/>
+  </g>
+</svg>

@@ -226,7 +226,7 @@ export default function ArticlesPage() {
 
   // Apple-style smooth easing
   const springConfig = {
-    type: "spring",
+    type: "spring" as const,
     damping: 30,
     stiffness: 100,
     mass: 0.8
@@ -271,7 +271,7 @@ export default function ArticlesPage() {
   return (
     <div className="pt-20">
       {/* Hero Section */}
-      <section className="section-padding bg-gradient-to-br from-blue-100 via-purple-100 via-indigo-150 to-cyan-200">
+      <section className="relative section-padding bg-gradient-to-br from-blue-100 via-purple-100 via-indigo-150 to-cyan-200">
         <div className="absolute inset-0 bg-white/20"/>
         <div className="container-custom relative">
           <motion.div
@@ -382,8 +382,7 @@ export default function ArticlesPage() {
                         transition: { 
                           duration: 1.4,
                           delay: index * 0.1,
-                          ease: [0.215, 0.61, 0.355, 1],
-                          ...springConfig
+                          ease: [0.215, 0.61, 0.355, 1]
                         }
                       }
                     }}
@@ -435,8 +434,7 @@ export default function ArticlesPage() {
                         transition: { 
                           duration: 1.2,
                           delay: index * 0.06,
-                          ease: [0.215, 0.61, 0.355, 1],
-                          ...springConfig
+                          ease: [0.215, 0.61, 0.355, 1]
                         }
                       }
                     }}
@@ -518,17 +516,10 @@ function ArticleCard({ article, featured = false }: ArticleCardProps) {
               </div>
             </div>
             
-            <Button 
-              size="sm" 
-              variant="ghost" 
-              className="group/btn pointer-events-none"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <Link href={`/articles/${article.attributes.slug}`} className="flex items-center space-x-1 pointer-events-auto">
-                <span>Read More</span>
-                <ArrowRight className="h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
-              </Link>
-            </Button>
+            <div className="flex items-center space-x-1 text-sm text-primary group-hover:text-primary/80 transition-colors">
+              <span>Read More</span>
+              <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
+            </div>
           </div>
         </div>
       </CardContent>
